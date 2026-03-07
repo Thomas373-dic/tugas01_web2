@@ -2,22 +2,38 @@
 <html xmlns:th="http://www.thymeleaf.org">
 
 <!-- Fragment: Navbar -->
-<nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-        <a class="navbar-brand" th:href="@{/}">Spring MVC Lab</a>
-        <div class="navbar-nav">
-            <a class="nav-link" th:href="@{/}">Home</a>
-            <a class="nav-link" th:href="@{/products}">Produk</a>
-            <a class="nav-link" th:href="@{/about}">About</a>
+<nav th:fragment="navbar"
+     class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 shadow-xl">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <a th:href="@{/}"
+           class="text-2xl font-extrabold text-white tracking-wide hover:text-cyan-200 transition duration-300">
+            Spring MVC Lab
+        </a>
+
+        <div class="space-x-6">
+            <a th:href="@{/}"
+               class="text-white/90 hover:text-cyan-200 font-medium transition duration-300">
+                Home
+            </a>
+            <a th:href="@{/products}"
+               class="text-white/90 hover:text-cyan-200 font-medium transition duration-300">
+                Produk
+            </a>
+            <a th:href="@{/about}"
+               class="text-white/90 hover:text-cyan-200 font-medium transition duration-300">
+                About
+            </a>
         </div>
     </div>
 </nav>
 
 <!-- Fragment: Footer -->
-<footer th:fragment="footer" class="bg-light text-center py-3 mt-5">
-    <div class="container">
-        <p class="text-muted mb-0">
-            Spring MVC Lab &copy; 2026 | WEB-202 Week 4
+<footer th:fragment="footer"
+        class="bg-gray-100 border-t mt-10">
+    <div class="max-w-7xl mx-auto px-6 py-6 text-center">
+        <p class="text-gray-500 text-sm">
+            © MID TEST WEB_2
         </p>
     </div>
 </footer>
